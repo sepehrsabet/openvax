@@ -1,0 +1,16 @@
+# Dependencies for pipeline/OPENVAXX_Pipeline.ipynb
+# Collected from every import in the notebook. Versions are NOT pinned yet (see docs/ROADMAP.md).
+pandas
+numpy
+matplotlib
+plotly
+kaleido
+scipy
+scikit-learn
+requests
+datasets
+transformers
+torch
+accelerate
+neofox
+jupyter

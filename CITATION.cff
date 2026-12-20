@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OpenVAXX: open pipeline for personalized neoantigen vaccine design in rare, low-mutation-burden cancers"
+type: software
+authors:
+  - given-names: "Sepehr"
+    family-names: "[LAST NAME]"
+repository-code: "https://github.com/sepehrsabet/openvax"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-01"

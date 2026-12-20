@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+data/
+*.vcf
+*.vcf.gz
+*.bam
+.DS_Store
